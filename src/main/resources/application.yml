@@ -3,11 +3,11 @@ server:
 
 spring:
   application:
-    name: qagenie-backend
+    name: test-backend
   datasource:
-    url: jdbc:oracle:thin:@//${DB_HOST:localhost}:${DB_PORT:1521}/${DB_SERVICE:FREEPDB1}
-    username: ${DB_USER:qagenie}
-    password: ${DB_PASSWORD:change_me}
+    url: jdbc:oracle:thin:@//${DB_HOST}:${DB_PORT}/${DB_SERVICE}
+    username: ${DB_USER}
+    password: ${DB_PASSWORD}
     driver-class-name: oracle.jdbc.OracleDriver
     hikari:
       maximum-pool-size: 10
